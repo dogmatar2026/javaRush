@@ -4,37 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b01cee2a-285f-44f3-ae33-b5f70950cfc0" name="Changes" comment="Test">
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javaRushTraining.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task06/Identifiable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task06/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task06/Person.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task06/Student.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task07/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task07/MultiFunctionDevice.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task07/Printable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task07/Scannable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task08/Appliance.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task08/Chargeable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task08/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task08/SmartPhone.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task10/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task10/Nameable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task10/User.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task11/InterfaceA.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task11/InterfaceB.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task11/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task11/MultiAction.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task12/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task12/MediaDevice.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task12/Player.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/level20/task12/Recorder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/level20/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/level20/task05/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/level20/task05/Car.java" afterDir="false" />
+    <list default="true" id="b01cee2a-285f-44f3-ae33-b5f70950cfc0" name="Changes" comment="level 20. task 12">
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/level1/Action.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/level1/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/level1/NumberPredicate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/level2/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/task13/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/task13/MessagePrinter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/task14/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/task14/NumberChecker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/task15/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/task16/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/level20/functionalInterface/task16/StringTransformer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,15 +27,15 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Record" />
-        <option value="Interface" />
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="master" />
+        <entry key="$PROJECT_DIR$" value="01" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -92,11 +74,11 @@
   </component>
   <component name="RunManager" selected="Application.Main">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="level20.task12.Main" />
+      <option name="MAIN_CLASS_NAME" value="level20.functionalInterface.task16.Main" />
       <module name="javaRushTraining" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="level20.task12.*" />
+          <option name="PATTERN" value="level20.functionalInterface.task16.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -104,12 +86,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="level20.task07.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="level20.task07.Main" />
+    <configuration name="level20.functionalInterface.level1.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="level20.functionalInterface.level1.Main" />
       <module name="javaRushTraining" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="level20.task07.*" />
+          <option name="PATTERN" value="level20.functionalInterface.level1.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -117,12 +99,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="level20.task08.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="level20.task08.Main" />
+    <configuration name="level20.functionalInterface.task13.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="level20.functionalInterface.task13.Main" />
       <module name="javaRushTraining" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="level20.task08.*" />
+          <option name="PATTERN" value="level20.functionalInterface.task13.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -130,12 +112,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="level20.task10.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="level20.task10.Main" />
+    <configuration name="level20.functionalInterface.task14.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="level20.functionalInterface.task14.Main" />
       <module name="javaRushTraining" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="level20.task10.*" />
+          <option name="PATTERN" value="level20.functionalInterface.task14.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -143,12 +125,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="level20.task11.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="level20.task11.Main" />
+    <configuration name="level20.functionalInterface.task15.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="level20.functionalInterface.task15.Main" />
       <module name="javaRushTraining" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="level20.task11.*" />
+          <option name="PATTERN" value="level20.functionalInterface.task15.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -159,10 +141,10 @@
     <recent_temporary>
       <list>
         <item itemvalue="Application.Main" />
-        <item itemvalue="Application.level20.task11.Main" />
-        <item itemvalue="Application.level20.task10.Main" />
-        <item itemvalue="Application.level20.task08.Main" />
-        <item itemvalue="Application.level20.task07.Main" />
+        <item itemvalue="Application.level20.functionalInterface.task15.Main" />
+        <item itemvalue="Application.level20.functionalInterface.task14.Main" />
+        <item itemvalue="Application.level20.functionalInterface.task13.Main" />
+        <item itemvalue="Application.level20.functionalInterface.level1.Main" />
       </list>
     </recent_temporary>
   </component>
@@ -175,7 +157,7 @@
       <option name="presentableId" value="Default" />
       <updated>1776957647490</updated>
       <workItem from="1776957648634" duration="4825000" />
-      <workItem from="1777022491048" duration="2863000" />
+      <workItem from="1777022491048" duration="9927000" />
     </task>
     <task id="LOCAL-00001" summary="Test">
       <created>1776957743832</created>
@@ -191,7 +173,14 @@
       <option name="project" value="LOCAL" />
       <updated>1776957937422</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="level 20. task 12">
+      <created>1777025990806</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1777025990806</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -199,6 +188,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Test" />
-    <option name="LAST_COMMIT_MESSAGE" value="Test" />
+    <MESSAGE value="level 20. task 12" />
+    <option name="LAST_COMMIT_MESSAGE" value="level 20. task 12" />
   </component>
 </project>
