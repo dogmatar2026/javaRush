@@ -8,7 +8,7 @@ public class NewsReader implements Observer{
     }
 
     @Override
-    public void update(String event) {
-        System.out.println(name + " get news: " + event);
+    public void update(String news) {
+        System.out.println(name + " получил новость: " + news);
     }
 }
